@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://ktp3m4x0fahy"]
+
+[ext_resource type="PackedScene" uid="uid://bjvvc4yryfqdq" path="res://scenes/player.tscn" id="1_ymo8b"]
+[ext_resource type="PackedScene" uid="uid://dux70gsmw7ob" path="res://scenes/World 1.tscn" id="2_gpsl1"]
+[ext_resource type="PackedScene" uid="uid://druwpe3lb4f0m" path="res://scenes/TriggerArea.tscn" id="3_gpsl1"]
+
+[node name="Level 1" type="Node3D" unique_id=1976123953]
+
+[node name="Player" parent="." unique_id=791416939 instance=ExtResource("1_ymo8b")]
+
+[node name="World 1" parent="." unique_id=877977365 instance=ExtResource("2_gpsl1")]
+
+[node name="Area3D" parent="." unique_id=2121578791 instance=ExtResource("3_gpsl1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0669003, 0, -36.15183)
+sceneName = "Win Screen"
+
+[node name="Area3D2" parent="." unique_id=430193586 instance=ExtResource("3_gpsl1")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7557688, -3.9402747, -13.954241)

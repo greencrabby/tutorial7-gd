@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://doltqdncnrcbx"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_danfw"]
+albedo_color = Color(1, 1, 0, 1)
+
+[node name="ObjLamp" type="Node3D" unique_id=283050310]
+
+[node name="lamp" type="CSGCombiner3D" parent="." unique_id=1200162710]
+use_collision = true
+
+[node name="CSGCylinder3D" type="CSGCylinder3D" parent="lamp" unique_id=403274071]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.42041016, 0)
+radius = 0.35986328
+height = 1.1591797
+cone = true
+
+[node name="CSGCylinder3D2" type="CSGCylinder3D" parent="lamp" unique_id=855742314]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.11480713, 0)
+radius = 0.2368164
+height = 1.6185303
+
+[node name="CSGPolygon3D" type="CSGPolygon3D" parent="lamp" unique_id=189410245]
+polygon = PackedVector2Array(0, 0, 0, 1, 0.6507661, 0.99777323, 1, 0)
+mode = 1
+spin_degrees = 360.0
+spin_sides = 8
+material = SubResource("StandardMaterial3D_danfw")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="." unique_id=268051331]
+light_color = Color(1, 1, 0, 1)
+light_energy = 5.0
+omni_range = 4096.0

@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://druwpe3lb4f0m"]
+
+[ext_resource type="Script" uid="uid://bsoppnbt7ikjg" path="res://scenes/TriggerArea.gd" id="1_egbd4"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_egbd4"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_64pil"]
+
+[node name="Area3D" type="Area3D" unique_id=2121578791]
+script = ExtResource("1_egbd4")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1796989116]
+shape = SubResource("BoxShape3D_egbd4")
+
+[node name="CSGMesh3D" type="CSGMesh3D" parent="." unique_id=1338968743]
+mesh = SubResource("BoxMesh_64pil")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

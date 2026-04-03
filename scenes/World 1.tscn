@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://dux70gsmw7ob"]
+
+[ext_resource type="PackedScene" uid="uid://doltqdncnrcbx" path="res://scenes/ObjLamp.tscn" id="1_cb4d4"]
+
+[node name="World 1" type="Node3D" unique_id=877977365]
+
+[node name="CSGCombiner3D" type="CSGCombiner3D" parent="." unique_id=1189439670]
+use_collision = true
+
+[node name="Room 1" type="CSGBox3D" parent="CSGCombiner3D" unique_id=1861091150]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9434204, 1.7345581, -10.298988)
+use_collision = true
+flip_faces = true
+size = Vector3(5.307495, 4.469116, 32.1548)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="CSGCombiner3D" unique_id=417440029]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.8009796, 1.7487488, -31.53691)
+flip_faces = true
+size = Vector3(20.992462, 4.494446, 19.143188)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="CSGCombiner3D" unique_id=626767376]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.9459114, -2.2896066, -11.741386)
+flip_faces = true
+size = Vector3(5.311409, 4.9501953, 5.8847046)
+
+[node name="CSGBox3D" type="CSGBox3D" parent="." unique_id=2131434251]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0668793, -0.27267456, -11.728088)
+use_collision = true
+size = Vector3(1.1594543, 0.45465088, 3.2860107)
+
+[node name="ObjLamp" parent="." unique_id=283050310 instance=ExtResource("1_cb4d4")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.62691593, 0.5713239, 3.2676048)
